@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-page="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkers • Play Online (Local)</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"></div>
+        <div>Amar Checkers</div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="game.html">Play</a>
+        <a href="login.html" id="navLogin">Login</a>
+        <a href="#" class="btn ghost" id="logoutBtn" style="display:none;">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <span class="badge">New • Smooth Moves & Kings</span>
+        <h1>Classic Checkers, modern polish.</h1>
+        <p>Play a clean, responsive, two-player checkers game right in your browser. Log in to track sessions locally. Smooth animations, valid-move highlights, and basic rules enforced.</p>
+        <div class="hero-cta">
+          <a href="game.html" class="btn primary">Start Playing</a>
+          <a href="login.html" class="btn">Login</a>
+          <a href="register.html" class="btn ghost">Register</a>
+        </div>
+        <div class="legend" style="margin-top:12px">
+          <span class="dot red"></span> Red moves up
+          <span class="dot black"></span> Black moves down
+        </div>
+      </div>
+      <div class="hero-board">
+        <div class="hero-grid">
+          <!-- Decorative board will be filled by script.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Nova Checkers. All rights reserved.</div>
+  </footer>
+</body>
+</html>

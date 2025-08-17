@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-page="game">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play • Checkers</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"></div>
+        <div>Nova Checkers</div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="game.html">Play</a>
+        <a href="#" class="btn ghost" id="logoutBtn">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="game-layout">
+      <div class="panel">
+        <div class="turn-banner">
+          <div><strong>Turn:</strong> <span class="pill" id="turnLabel">—</span></div>
+          <div class="legend">
+            <span class="dot red"></span> Red
+            <span class="dot black"></span> Black
+          </div>
+        </div>
+        <div class="board" id="board">
+          <div class="board-grid" id="grid"></div>
+        </div>
+        <div style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap">
+          <button class="btn" id="restartBtn">Restart</button>
+          <button class="btn" id="forfeitBtn">Forfeit</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Moves</h3>
+        <ol class="moves" id="movesLog"></ol>
+        <div class="note" id="status"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Nova Checkers. All rights reserved.</div>
+  </footer>
+</body>
+</html>
